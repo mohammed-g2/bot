@@ -26,7 +26,8 @@ def configure():
     'SECRET_KEY': os.environ.get('SECRET_KEY') or secrets.token_hex(16),
     'ALLOWED_EXTENSIONS': ['xml'],
     'UPLOAD_FOLDER': data_dir,
-    'MAX_CONTENT_LENGTH': 2 * 1024 * 1024
+    'MAX_CONTENT_LENGTH': 2 * 1024 * 1024,
+    'ENV': os.environ.get('ENV')
   }
 
 

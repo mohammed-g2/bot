@@ -16,7 +16,7 @@ async def setup_bot():
   if telegram_app.job_queue:
     await telegram_app.job_queue.start()
 
-if 'PYTHONANYWHERE_DOMAIN' in os.environ:
+if 'PYTHONANYWHERE_DOMAIN' in os.environ or config_map['ENV'] == 'development':
   loop = asyncio.get_event_loop()
   loop.run_until_complete(setup_bot())
 
