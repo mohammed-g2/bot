@@ -10,10 +10,9 @@ wheels/
 .venv
 
 
-bot.py
-rss.py
-notes.txt
 .python-version
 .env
+test.py
 
 data/
+notes/
