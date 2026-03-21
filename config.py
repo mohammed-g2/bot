@@ -22,7 +22,6 @@ def configure():
   
   return {
     'TOKEN': os.environ.get('TOKEN'),
-    'CODE': os.environ.get('CODE'),
     'CHANNEL_ID': os.environ.get('CHANNEL_ID'),
     'SECRET_KEY': os.environ.get('SECRET_KEY') or secrets.token_hex(16),
     'ALLOWED_EXTENSIONS': ['xml'],

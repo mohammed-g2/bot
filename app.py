@@ -1,16 +1,12 @@
 import os
-import asyncio
 from werkzeug.utils import secure_filename
 from flask import Flask, request, abort
 from telegram import Update
-from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
-from config import configure, allowed_file, decode_timed_token
+from telegram.ext import CommandHandler, ContextTypes
+from config import allowed_file, decode_timed_token
 
 
-config_map = configure()
-telegram_app = ApplicationBuilder().token(config_map['TOKEN']).build()
-
-def create_app():
+def create_app(config_map: dict, telegram_app):
   app = Flask(__name__)
   app.config.from_mapping(config_map)
   
